@@ -20,6 +20,7 @@ I read open-source code every day and file issues for the bugs I find.
 - 🌱 I'm currently learning **Python internals, testing patterns, and how large OSS projects are maintained**
 - 💬 Ask me about **writing useful bug reports, the NoneBot/QQ-bot ecosystem, or Galgame**
 - 📫 How to reach me: open an issue on one of my repos
+- 📝 Blog: [suellen.me](https://suellen.me/) — notes, projects, and event posts
 
 ## 🧰 Tech Stack
 
